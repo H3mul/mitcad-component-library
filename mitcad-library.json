@@ -19,6 +19,13 @@
       "category": "panel",
       "name": "modular panel",
       "preview": "previews/modular-panel.png"
+    },
+    {
+      "id": "panel",
+      "path": "panel/panel.mitcad",
+      "category": "panel",
+      "name": "panel",
+      "preview": "previews/panel.png"
     }
   ]
 }
