@@ -21,25 +21,10 @@
       "preview": "previews/modular-panel.png"
     },
     {
-      "id": "panel",
-      "path": "panel/panel.mitcad",
-      "category": "panel",
-      "name": "panel",
-      "preview": "previews/panel.png"
-    },
-    {
-      "id": "modular-panel-2",
-      "path": "panel/modular-panel-2.mitcad",
-      "category": "panel",
-      "name": "modular-panel",
-      "preview": "previews/modular-panel-2.png"
-    },
-    {
-      "id": "modular-panel-3",
-      "path": "panel/modular-panel-3.mitcad",
-      "category": "panel",
-      "name": "modular panel",
-      "preview": "previews/modular-panel-3.png"
+      "id": "screw-knob",
+      "path": "parts/screw-knob.mitcad",
+      "name": "screw_knob",
+      "preview": "previews/screw-knob.png"
     }
   ]
 }
