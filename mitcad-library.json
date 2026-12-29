@@ -1,0 +1,24 @@
+{
+  "format": "mitcad-library",
+  "version": 1,
+  "id": "mini-rack-panel",
+  "name": "mini-rack-panel",
+  "library_version": "0.1.0",
+  "license": "CC0-1.0",
+  "units": "mm",
+  "categories": [
+    {
+      "id": "panel",
+      "name": "panel"
+    }
+  ],
+  "components": [
+    {
+      "id": "modular-panel",
+      "path": "panel/modular-panel.mitcad",
+      "category": "panel",
+      "name": "modular panel",
+      "preview": "previews/modular-panel.png"
+    }
+  ]
+}
