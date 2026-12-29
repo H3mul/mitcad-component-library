@@ -10,6 +10,10 @@
     {
       "id": "panel",
       "name": "panel"
+    },
+    {
+      "id": "misc",
+      "name": "Misc"
     }
   ],
   "components": [
@@ -25,6 +29,17 @@
       "path": "parts/screw-knob.mitcad",
       "name": "screw_knob",
       "preview": "previews/screw-knob.png"
+    },
+    {
+      "id": "screw-knob-2",
+      "path": "misc/screw-knob-2.mitcad",
+      "category": "misc",
+      "name": "screw_knob",
+      "keywords": [
+        "screw",
+        "knob"
+      ],
+      "preview": "previews/screw-knob-2.png"
     }
   ]
 }
