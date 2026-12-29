@@ -18,6 +18,18 @@
       "path": "parts/screw-knob.mitcad",
       "name": "screw_knob",
       "preview": "previews/screw-knob.png"
+    },
+    {
+      "id": "10in-modular-rack-panel",
+      "path": "misc/10in-modular-rack-panel.mitcad",
+      "category": "misc",
+      "name": "10in-modular-rack-panel",
+      "keywords": [
+        "rack",
+        "panel",
+        "vent"
+      ],
+      "preview": "previews/10in-modular-rack-panel.png"
     }
   ]
 }
