@@ -1,16 +1,12 @@
 {
   "format": "mitcad-library",
   "version": 1,
-  "id": "mini-rack-panel",
-  "name": "mini-rack-panel",
+  "id": "h3mul-component-library",
+  "name": "h3mul-component-library",
   "library_version": "0.1.0",
   "license": "CC0-1.0",
   "units": "mm",
   "categories": [
-    {
-      "id": "panel",
-      "name": "panel"
-    },
     {
       "id": "misc",
       "name": "Misc"
@@ -18,28 +14,10 @@
   ],
   "components": [
     {
-      "id": "modular-panel",
-      "path": "panel/modular-panel.mitcad",
-      "category": "panel",
-      "name": "modular panel",
-      "preview": "previews/modular-panel.png"
-    },
-    {
       "id": "screw-knob",
       "path": "parts/screw-knob.mitcad",
       "name": "screw_knob",
       "preview": "previews/screw-knob.png"
-    },
-    {
-      "id": "screw-knob-2",
-      "path": "misc/screw-knob-2.mitcad",
-      "category": "misc",
-      "name": "screw_knob",
-      "keywords": [
-        "screw",
-        "knob"
-      ],
-      "preview": "previews/screw-knob-2.png"
     }
   ]
 }
