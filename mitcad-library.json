@@ -15,8 +15,14 @@
   "components": [
     {
       "id": "screw-knob",
-      "path": "parts/screw-knob.mitcad",
+      "path": "misc/screw-knob.mitcad",
+      "category": "misc",
       "name": "screw_knob",
+      "keywords": [
+        "rack",
+        "screw",
+        "knob"
+      ],
       "preview": "previews/screw-knob.png"
     },
     {
